@@ -1,0 +1,660 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./output.css" rel="stylesheet">
+  
+</head>
+<body>
+ <header>
+<section class="flex m-4 ">
+    <div class="flex-1 ">
+        <img src="logo.png.svg" alt="##" class="h-[30px] ">
+    </div>
+    <div class="flex-1  flex gap-4   ">
+        <!-- <video src="vide1.webm"></video>
+        <video src="vide2.webm"></video>
+        <video src="vid3.webm"></video> -->
+        <img src="home.jpg" alt="##" class="h-[30px] ">
+        <img src="bulb.jpg" alt="" class="h-[30px] ">
+        <img src="service.jpg" alt="" class="h-[30px] ">
+    </div>
+    <div class="flex-1 flex  gap-1.5 ">
+<img src="website.png" alt="" class="h-[30px] ">
+<img src="sticks.png" alt=""  class="h-[30px] ">
+      
+
+    </div>
+</section>
+<section class="shadow-2xl  flex  m-6 rounded-2xl p-3 ">
+
+    <div class="flex-1 border-r-3  border-gray-500 text-center hover:bg-gray-400 hover:rounded-full ">
+        <h1>Where </h1>
+        <h1>Search Destinations </h1>
+    </div>
+    <div class="flex-1  border-r-3  border-gray-500 p-2  text-center hover:bg-gray-400 hover:rounded-full   ">
+        <h1>Check in </h1>
+        <h2>Add Dates</h2>
+
+
+    </div>
+    <div class="flex-1 border-r-3  border-gray-500 text-center hover:bg-gray-400 hover:rounded-full ">
+
+        <h1>check out </h1>
+        <h1>Add Dates </h1>
+    </div>
+
+    <div class="flex-1 flex flex-col  text-center hover:bg-gray-400 hover:rounded-full  ">
+        <div class="flex-1 ">
+        <h1>Who</h1>
+        <h1>Add guests</h1>
+        <div>
+<img src="search1.jpg" alt="@@search" class="h-[30px] hover:bg-gray-300  ">
+        </div>
+
+    </div>
+     <div></div>
+      <div></div>
+</section>
+
+ </header>
+
+<section class="flex flex-col p-4">
+  <div class="relative">
+    <!-- Scroll Buttons -->
+    <button onclick="movingbtn('left')"
+            class="absolute left-0 top-1/2 -translate-y-1/2  shadow px-3 py-2 rounded-full z-10 bg-blue-600  font-black 
+            text-2xl hover:bg-red-700 hover:checked:bg-black ">
+      ←
+    </button>
+    <button onclick="movingbtn('right')"
+            class="absolute right-0 top-1/2 -translate-y-1/2 bg-white shadow px-3 py-2 rounded-full z-10">
+      →
+    </button>
+
+    <!-- Heading -->
+    <i class="block mb-4 text-gray-700">Available next month in Paris</i>
+
+    <!-- Scrollable Image Container -->
+    <div id="imageGallery"
+         class="flex overflow-x-auto whitespace-nowrap gap-4 scroll-smooth px-8 py-4">
+      <img src="r1.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="r2.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="r3.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="r4.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="r5.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="r6.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="r7.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="2.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="3.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="4.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="5.webp" alt="" class="h-32 flex-shrink-0 rounded">
+    </div>
+  </div>
+</section>
+
+<script>
+function movingbtn(direction){
+    const btn1=document.getElementById('imageGallery');
+    const scrolling=btn1.offsetWidth;
+
+    btn1.scrollBy({
+        left: direction==='right' ? scrolling : -scrolling,
+         behaviour:'smooth'
+    })
+}
+</script>
+ <script>
+function scrolling(direction) {
+  const gallery = document.getElementById('imageGallery');
+  const scrollAmount = gallery.offsetWidth;
+
+  gallery.scrollBy({
+    left: direction === 'right' ? scrollAmount : -scrollAmount,
+    behavior: 'smooth'
+  });
+}
+</script>
+
+
+
+<section class="flex flex-col p-4">
+  <div class="relative">
+    <!-- Scroll Buttons -->
+    <button onclick="movingbtn('left')"
+            class="absolute left-0 top-1/2 -translate-y-1/2  shadow px-3 py-2 rounded-full z-10 bg-blue-600  font-black 
+            text-2xl hover:bg-red-700 hover:checked:bg-black ">
+      ←
+    </button>
+    <button onclick="movingbtn('right')"
+            class="absolute right-0 top-1/2 -translate-y-1/2 bg-white shadow px-3 py-2 rounded-full z-10">
+      →
+    </button>
+
+    <!-- Heading -->
+    <i class="block mb-4 text-gray-700">Available next month in Paris</i>
+
+    <!-- Scrollable Image Container -->
+    <div id="imageGallery"
+         class="flex overflow-x-auto whitespace-nowrap gap-4 scroll-smooth px-8 py-4">
+      <img src="r1.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="r2.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="r3.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="r4.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="r5.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="r6.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="r7.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="2.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="3.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="4.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="5.webp" alt="" class="h-32 flex-shrink-0 rounded">
+    </div>
+  </div>
+</section>
+
+<script>
+function movingbtn(direction){
+    const btn1=document.getElementById('imageGallery');
+    const scrolling=btn1.offsetWidth;
+
+    btn1.scrollBy({
+        left: direction==='right' ? scrolling : -scrolling,
+         behaviour:'smooth'
+    })
+}
+</script>
+ <script>
+function scrolling(direction) {
+  const gallery = document.getElementById('imageGallery');
+  const scrollAmount = gallery.offsetWidth;
+
+  gallery.scrollBy({
+    left: direction === 'right' ? scrollAmount : -scrollAmount,
+    behavior: 'smooth'
+  });
+}
+</script>
+
+
+
+<section class="flex flex-col p-4">
+  <div class="relative">
+    <!-- Scroll Buttons -->
+    <button onclick="movingbtn('left')"
+            class="absolute left-0 top-1/2 -translate-y-1/2  shadow px-3 py-2 rounded-full z-10 bg-blue-600  font-black 
+            text-2xl hover:bg-red-700 hover:checked:bg-black ">
+      ←
+    </button>
+    <button onclick="movingbtn('right')"
+            class="absolute right-0 top-1/2 -translate-y-1/2 bg-white shadow px-3 py-2 rounded-full z-10">
+      →
+    </button>
+
+    <!-- Heading -->
+    <i class="block mb-4 text-gray-700">Popular homes in Nairobi</i>
+
+    <!-- Scrollable Image Container -->
+    <div id="imageGallery"
+         class="flex overflow-x-auto whitespace-nowrap gap-4 scroll-smooth px-8 py-4">
+      <img src="2.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="3.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="4.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="5.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="6.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="7.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="5.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="6.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="2.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="4.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="5.webp" alt="" class="h-32 flex-shrink-0 rounded">
+    </div>
+  </div>
+</section>
+
+<script>
+function movingbtn(direction){
+    const btn1=document.getElementById('imageGallery');
+    const scrolling=btn1.offsetWidth;
+
+    btn1.scrollBy({
+        left: direction==='right' ? scrolling : -scrolling,
+         behaviour:'smooth'
+    })
+}
+</script>
+ <script>
+function scrolling(direction) {
+  const gallery = document.getElementById('imageGallery');
+  const scrollAmount = gallery.offsetWidth;
+
+  gallery.scrollBy({
+    left: direction === 'right' ? scrollAmount : -scrollAmount,
+    behavior: 'smooth'
+  });
+}
+</script>
+
+
+
+<section class="flex flex-col p-4">
+  <div class="relative">
+    <!-- Scroll Buttons -->
+    <button onclick="movingbtn('left')"
+            class="absolute left-0 top-1/2 -translate-y-1/2  shadow px-3 py-2 rounded-full z-10 bg-blue-600  font-black 
+            text-2xl hover:bg-red-700 hover:checked:bg-black ">
+      ←
+    </button>
+    <button onclick="movingbtn('right')"
+            class="absolute right-0 top-1/2 -translate-y-1/2 bg-white shadow px-3 py-2 rounded-full z-10">
+      →
+    </button>
+
+    <!-- Heading -->
+    <i class="block mb-4 text-gray-700">Stay in London</i>
+
+    <!-- Scrollable Image Container -->
+    <div id="imageGallery"
+         class="flex overflow-x-auto whitespace-nowrap gap-4 scroll-smooth px-8 py-4">
+      <img src="r4.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="r6" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="r3.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="r7.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="r1.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="r3.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="r7.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="2.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="3.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="4.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="5.webp" alt="" class="h-32 flex-shrink-0 rounded">
+    </div>
+  </div>
+</section>
+
+<script>
+function movingbtn(direction){
+    const btn1=document.getElementById('imageGallery');
+    const scrolling=btn1.offsetWidth;
+
+    btn1.scrollBy({
+        left: direction==='right' ? scrolling : -scrolling,
+         behaviour:'smooth'
+    })
+}
+</script>
+ <script>
+function scrolling(direction) {
+  const gallery = document.getElementById('imageGallery');
+  const scrollAmount = gallery.offsetWidth;
+
+  gallery.scrollBy({
+    left: direction === 'right' ? scrollAmount : -scrollAmount,
+    behavior: 'smooth'
+  });
+}
+</script>
+
+
+
+<section class="flex flex-col p-4">
+  <div class="relative">
+    <!-- Scroll Buttons -->
+    <button onclick="movingbtn('left')"
+            class="absolute left-0 top-1/2 -translate-y-1/2  shadow px-3 py-2 rounded-full z-10 bg-blue-600  font-black 
+            text-2xl hover:bg-red-700 hover:checked:bg-black ">
+      ←
+    </button>
+    <button onclick="movingbtn('right')"
+            class="absolute right-0 top-1/2 -translate-y-1/2 bg-white shadow px-3 py-2 rounded-full z-10">
+      →
+    </button>
+
+    <!-- Heading -->
+    <i class="block mb-4 text-gray-700">Available next month in AL-Riyad</i>
+
+    <!-- Scrollable Image Container -->
+    <div id="imageGallery"
+         class="flex overflow-x-auto whitespace-nowrap gap-4 scroll-smooth px-8 py-4">
+      <img src="5.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="r3.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="8.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="r3.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="r4.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="5.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="2.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="r3.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="3.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="4.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="5.webp" alt="" class="h-32 flex-shrink-0 rounded">
+    </div>
+  </div>
+</section>
+
+<script>
+function movingbtn(direction){
+    const btn1=document.getElementById('imageGallery');
+    const scrolling=btn1.offsetWidth;
+
+    btn1.scrollBy({
+        left: direction==='right' ? scrolling : -scrolling,
+         behaviour:'smooth'
+    })
+}
+</script>
+ <script>
+function scrolling(direction) {
+  const gallery = document.getElementById('imageGallery');
+  const scrollAmount = gallery.offsetWidth;
+
+  gallery.scrollBy({
+    left: direction === 'right' ? scrollAmount : -scrollAmount,
+    behavior: 'smooth'
+  });
+}
+</script>
+
+
+
+<section class="flex flex-col p-4">
+  <div class="relative">
+    <!-- Scroll Buttons -->
+    <button onclick="movingbtn('left')"
+            class="absolute left-0 top-1/2 -translate-y-1/2  shadow px-3 py-2 rounded-full z-10 bg-blue-600  font-black 
+            text-2xl hover:bg-red-700 hover:checked:bg-black ">
+      ←
+    </button>
+    <button onclick="movingbtn('right')"
+            class="absolute right-0 top-1/2 -translate-y-1/2 bg-white shadow px-3 py-2 rounded-full z-10">
+      →
+    </button>
+
+    <!-- Heading -->
+    <i class="block mb-4 text-gray-700">Homes in Rome</i>
+
+    <!-- Scrollable Image Container -->
+    <div id="imageGallery"
+         class="flex overflow-x-auto whitespace-nowrap gap-4 scroll-smooth px-8 py-4">
+      <img src="r5.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="r4.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="r3.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="4.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="r1.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="r6.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="6.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="2.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="r6.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="4.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="r2.webp" alt="" class="h-32 flex-shrink-0 rounded">
+    </div>
+  </div>
+</section>
+
+<script>
+function movingbtn(direction){
+    const btn1=document.getElementById('imageGallery');
+    const scrolling=btn1.offsetWidth;
+
+    btn1.scrollBy({
+        left: direction==='right' ? scrolling : -scrolling,
+         behaviour:'smooth'
+    })
+}
+</script>
+ <script>
+function scrolling(direction) {
+  const gallery = document.getElementById('imageGallery');
+  const scrollAmount = gallery.offsetWidth;
+
+  gallery.scrollBy({
+    left: direction === 'right' ? scrollAmount : -scrollAmount,
+    behavior: 'smooth'
+  });
+}
+</script>
+
+
+
+<section class="flex flex-col p-4">
+  <div class="relative">
+    <!-- Scroll Buttons -->
+    <button onclick="movingbtn('left')"
+            class="absolute left-0 top-1/2 -translate-y-1/2  shadow px-3 py-2 rounded-full z-10 bg-blue-600  font-black 
+            text-2xl hover:bg-red-700 hover:checked:bg-black ">
+      ←
+    </button>
+    <button onclick="movingbtn('right')"
+            class="absolute right-0 top-1/2 -translate-y-1/2 bg-white shadow px-3 py-2 rounded-full z-10">
+      →
+    </button>
+
+    <!-- Heading -->
+    <i class="block mb-4 text-gray-700"> Available next month in Barcelona</i>
+
+    <!-- Scrollable Image Container -->
+    <div id="imageGallery"
+         class="flex overflow-x-auto whitespace-nowrap gap-4 scroll-smooth px-8 py-4">
+      <img src="r7.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="2.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="r4.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="r4.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="3.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="5.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="r7.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="r4.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="3.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="4.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="5.webp" alt="" class="h-32 flex-shrink-0 rounded">
+    </div>
+  </div>
+</section>
+
+<script>
+function movingbtn(direction){
+    const btn1=document.getElementById('imageGallery');
+    const scrolling=btn1.offsetWidth;
+
+    btn1.scrollBy({
+        left: direction==='right' ? scrolling : -scrolling,
+         behaviour:'smooth'
+    })
+}
+</script>
+ <script>
+function scrolling(direction) {
+  const gallery = document.getElementById('imageGallery');
+  const scrollAmount = gallery.offsetWidth;
+
+  gallery.scrollBy({
+    left: direction === 'right' ? scrollAmount : -scrollAmount,
+    behavior: 'smooth'
+  });
+}
+</script>
+
+
+
+<section class="flex flex-col p-4">
+  <div class="relative">
+    <!-- Scroll Buttons -->
+    <button onclick="movingbtn('left')"
+            class="absolute left-0 top-1/2 -translate-y-1/2  shadow px-3 py-2 rounded-full z-10 bg-blue-600  font-black 
+            text-2xl hover:bg-red-700 hover:checked:bg-black ">
+      ←
+    </button>
+    <button onclick="movingbtn('right')"
+            class="absolute right-0 top-1/2 -translate-y-1/2 bg-white shadow px-3 py-2 rounded-full z-10">
+      →
+    </button>
+
+    <!-- Heading -->
+    <i class="block mb-4 text-gray-700"> Place to stay in Milan</i>
+
+    <!-- Scrollable Image Container -->
+    <div id="imageGallery"
+         class="flex overflow-x-auto whitespace-nowrap gap-4 scroll-smooth px-8 py-4">
+      <img src="r1.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="r2.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="r3.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="r4.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="r5.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="r6.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="r7.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="2.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="3.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="4.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="5.webp" alt="" class="h-32 flex-shrink-0 rounded">
+    </div>
+  </div>
+</section>
+
+<script>
+function movingbtn(direction){
+    const btn1=document.getElementById('imageGallery');
+    const scrolling=btn1.offsetWidth;
+
+    btn1.scrollBy({
+        left: direction==='right' ? scrolling : -scrolling,
+         behaviour:'smooth'
+    })
+}
+</script>
+ <script>
+function scrolling(direction) {
+  const gallery = document.getElementById('imageGallery');
+  const scrollAmount = gallery.offsetWidth;
+
+  gallery.scrollBy({
+    left: direction === 'right' ? scrollAmount : -scrollAmount,
+    behavior: 'smooth'
+  });
+}
+</script>
+
+
+
+<section class="flex flex-col p-4">
+  <div class="relative">
+    <!-- Scroll Buttons -->
+    <button onclick="movingbtn('left')"
+            class="absolute left-0 top-1/2 -translate-y-1/2  shadow px-3 py-2 rounded-full z-10 bg-blue-600  font-black 
+            text-2xl hover:bg-red-700 hover:checked:bg-black ">
+      ←
+    </button>
+    <button onclick="movingbtn('right')"
+            class="absolute right-0 top-1/2 -translate-y-1/2 bg-white shadow px-3 py-2 rounded-full z-10">
+      →
+    </button>
+
+    <!-- Heading -->
+    <i class="block mb-4 text-gray-700">Check out homes in Madrid</i>
+
+    <!-- Scrollable Image Container -->
+    <div id="imageGallery"
+         class="flex overflow-x-auto whitespace-nowrap gap-4 scroll-smooth px-8 py-4">
+      <img src="r1.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="r2.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="r3.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="r4.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="r5.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="r6.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="r7.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="2.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="3.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="4.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="5.webp" alt="" class="h-32 flex-shrink-0 rounded">
+    </div>
+  </div>
+</section>
+
+<script>
+function movingbtn(direction){
+    const btn1=document.getElementById('imageGallery');
+    const scrolling=btn1.offsetWidth;
+
+    btn1.scrollBy({
+        left: direction==='right' ? scrolling : -scrolling,
+         behaviour:'smooth'
+    })
+}
+</script>
+ <script>
+function scrolling(direction) {
+  const gallery = document.getElementById('imageGallery');
+  const scrollAmount = gallery.offsetWidth;
+
+  gallery.scrollBy({
+    left: direction === 'right' ? scrollAmount : -scrollAmount,
+    behavior: 'smooth'
+  });
+}
+</script>
+<section class="flex flex-col p-4">
+  <div class="relative">
+    <!-- Scroll Buttons -->
+    <button onclick="movingbtn('left')"
+            class="absolute left-0 top-1/2 -translate-y-1/2  shadow px-3 py-2 rounded-full z-10 bg-blue-600  font-black 
+            text-2xl hover:bg-red-700 hover:checked:bg-black ">
+      ←
+    </button>
+    <button onclick="movingbtn('right')"
+            class="absolute right-0 top-1/2 -translate-y-1/2 bg-white shadow px-3 py-2 rounded-full z-10">
+      →
+    </button>
+
+    <!-- Heading -->
+    <i class="block mb-4 text-gray-700">Popular homes in Budapest</i>
+
+    <!-- Scrollable Image Container -->
+    <div id="imageGallery"
+         class="flex overflow-x-auto whitespace-nowrap gap-4 scroll-smooth px-8 py-4">
+      <img src="r1.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="r2.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="r3.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="r4.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="r5.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="r6.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="r7.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="2.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="3.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="4.webp" alt="" class="h-32 flex-shrink-0 rounded">
+      <img src="5.webp" alt="" class="h-32 flex-shrink-0 rounded">
+    </div>
+  </div>
+</section>
+
+<script>
+function movingbtn(direction){
+    const btn1=document.getElementById('imageGallery');
+    const scrolling=btn1.offsetWidth;
+
+    btn1.scrollBy({
+        left: direction==='right' ? scrolling : -scrolling,
+         behaviour:'smooth'
+    })
+}
+</script>
+ <script>
+function scrolling(direction) {
+  const gallery = document.getElementById('imageGallery');
+  const scrollAmount = gallery.offsetWidth;
+
+  gallery.scrollBy({
+    left: direction === 'right' ? scrollAmount : -scrollAmount,
+    behavior: 'smooth'
+  });
+}
+</script>
+
+
+
+<footer>
+
+<i>Inspiration for future getways </i>
+
+
+
+
+</footer>
+
+</body>
+</html>
